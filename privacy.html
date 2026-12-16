@@ -37,12 +37,12 @@
 <div class="wrap">
   <div class="brand">Let's<span class="dots">...</span></div>
   <h1>Privacy Policy</h1>
-  <div class="updated">Last updated: 2 September 2026</div>
+  <div class="updated">Last updated: 16 December 2026</div>
 
   <p>This Privacy Policy explains how <strong>Let's</strong> ("the app", "we", "us") collects, uses, and protects your information. Let's is operated by <strong>Siyanda Mavundla</strong>, a sole operator based in South Africa. If you have any questions, contact us at <a href="mailto:hello@letsapp.co.za">hello@letsapp.co.za</a>.</p>
 
   <div class="card">
-    <strong>The short version:</strong> We collect the minimum needed to help you find real-world activities near you. We never sell your data. Your exact location is never stored — it is deliberately blurred before it leaves your device. You can delete your account and all your data at any time from within the app.
+    <strong>The short version:</strong> We collect the minimum needed to help you find real-world activities near you. We never sell your data. Your exact location is never stored — it is deliberately blurred before it leaves your device. You can delete your account at any time from within the app.
   </div>
 
   <h2>Who this applies to</h2>
@@ -52,8 +52,10 @@
   <ul>
     <li><strong>Account details:</strong> your email address and a display name when you sign up.</li>
     <li><strong>Profile information you choose to add:</strong> a bio, profile photo, additional photos, and an optional Instagram handle.</li>
-    <li><strong>Approximate location:</strong> when you post or browse activities, we use your device location to show what is happening nearby. <strong>Your coordinates are rounded (fuzzed) to roughly a 1&nbsp;km grid before they leave your device</strong>, so your exact position is never transmitted or stored. You can decline location access, though some features will be limited.</li>
-    <li><strong>Activity posts and messages:</strong> the activities you broadcast and the messages you send in group or private chats.</li>
+    <li><strong>Approximate location:</strong> when you post or browse activities, we use your device location to show what is happening nearby. <strong>Your coordinates are rounded (fuzzed) to roughly a 1&nbsp;km grid before they leave your device</strong>, so your exact position is never sent to or stored on our servers. Your phone’s own location service may use it to name your area. You can decline location access, though some features will be limited.</li>
+    <li><strong>Activity posts and messages:</strong> the activities you broadcast and the messages you send in group or private chats. Deleted posts are saved in your private Post archive so that you can repost them.</li>
+    <li><strong>Photos, videos and audio:</strong> photos and short clips (up to 15 seconds, including sound) that you choose to share in an activity group. We access your camera, microphone or photos only when you choose to record or select something.</li>
+    <li><strong>Safety information:</strong> reports you send (including any screenshot), your block list, and records of members removed from a group. When a report is filed we save a copy of the reported user’s relevant recent posts and messages.</li>
     <li><strong>Notification token:</strong> a device identifier used only to deliver push notifications to you.</li>
   </ul>
 
@@ -68,7 +70,8 @@
 
   <h2>Who can see your information</h2>
   <ul>
-    <li><strong>Other users:</strong> your display name, profile photo, and activity posts are visible to people near you. Your bio, photo gallery, and Instagram handle are visible only to people you share an activity group with.</li>
+    <li><strong>Other users:</strong> your display name, profile photo, bio, Instagram handle and activity posts are visible to signed-in users. Your photo gallery is visible only to people you share an activity group with.</li>
+    <li><strong>Group members:</strong> photos and clips you share in a group are visible to that group’s members. The organiser can remove them, and can remove members.</li>
     <li><strong>Nobody else, commercially:</strong> we do not sell, rent, or trade your personal information to advertisers or third parties.</li>
     <li><strong>Service providers:</strong> we use trusted infrastructure providers to run the app — <strong>Supabase</strong> (database, storage, and authentication), <strong>Expo</strong> and <strong>Google Firebase</strong> (push notification delivery). They process data only to provide these services to us.</li>
     <li><strong>Legal:</strong> we may disclose information if required by law or to protect the safety of users.</li>
@@ -81,16 +84,23 @@
   <ul>
     <li>Passwords are stored only as secure one-way hashes — no one, including us, can read your password.</li>
     <li>Access to your posts, messages, photos, and profile is enforced at the database level, so people can only see what they are permitted to.</li>
-    <li>Profile photos are stored privately and shown through temporary, expiring links.</li>
+    <li>Gallery photos and group photos and clips are stored privately and shown through temporary, expiring links.</li>
     <li>Screenshots are blocked inside chats on supported devices.</li>
   </ul>
 
   <h2>Keeping and deleting your data</h2>
-  <p>We keep your information for as long as your account is active. <strong>You can permanently delete your account at any time</strong> from the app: go to your <strong>Profile</strong> screen and choose <strong>Delete my account</strong> under the Danger Zone. This permanently removes your profile, photos, posts, and messages and cannot be undone.</p>
-  <p>If you cannot access the app, you can request deletion by emailing <a href="mailto:hello@letsapp.co.za">hello@letsapp.co.za</a> from the address linked to your account, and we will delete your data.</p>
+  <p>We keep your information for as long as your account is active, except as follows:</p>
+  <ul>
+    <li><strong>Group photos and clips that have been removed, or whose activity has ended,</strong> are hidden from members straight away and permanently deleted about 90 days after they were uploaded (or at the next daily clean-up if already older).</li>
+    <li><strong>Reports and their evidence,</strong> including reported photos, clips, screenshots and copied messages, are kept for up to 12 months so that we can protect users and handle complaints, even if the content or account has been deleted. We keep them longer only if the law requires it.</li>
+  </ul>
+  <p><strong>You can permanently delete your account at any time</strong> from the app: go to your <strong>Profile</strong> screen and choose <strong>Delete my account</strong>. This removes your profile, posts, Post archive and messages immediately, and your stored photos and clips as described above. It cannot be undone.</p>
+  <p>If you cannot access the app, email <a href="mailto:hello@letsapp.co.za">hello@letsapp.co.za</a> from the address linked to your account and we will delete it.</p>
 
   <h2>Your rights</h2>
   <p>You may access, correct, or delete your personal information. Most of this you can do directly in the app; for anything else, contact us at <a href="mailto:hello@letsapp.co.za">hello@letsapp.co.za</a>.</p>
+
+  <p>You may also complain to South Africa’s <a href="https://inforegulator.org.za/">Information Regulator</a>.</p>
 
   <h2>Changes to this policy</h2>
   <p>We may update this policy from time to time. When we do, we will change the "last updated" date above, and significant changes will be communicated in the app.</p>
